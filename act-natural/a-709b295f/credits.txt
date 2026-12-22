@@ -1,0 +1,33 @@
+Act Natural
+
+The town, the people, the Moon, the loot, the sky and the
+newspaper are our own, made by our own code and scripts.
+
+SOUND
+Most effects are made by our own code. Some effects and the
+music's instruments use free recordings from:
+  VSCO 2 Community Edition, Versilian Studios (CC0)
+  Versilian Community Sample Library (CC0)
+
+LETTERING (all SIL Open Font License 1.1)
+  Oi, by Kostas Bartsokas
+  Mansalva, by Carolina Short
+  Chomsky, by Fredrick R. Brennan
+  League Gothic, by The League of Moveable Type
+  IM Fell DW Pica, by Igino Marini
+
+ENGINE
+  three.js, by mrdoob and contributors (MIT)
+  https://github.com/mrdoob/three.js
+  fflate, by Arjun Barrett (MIT)
+  https://101arrowz.github.io/fflate
+
+FULL LICENSE TEXTS
+  three.js: licenses/three-LICENSE.txt
+  fflate: licenses/fflate-LICENSE.txt
+  Lettering: the -OFL.txt files in ui/
+
+TOOLS
+  Blender, esbuild, FFmpeg
+
+No houses were harmed. Some were burgled.
